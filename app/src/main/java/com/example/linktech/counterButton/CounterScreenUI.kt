@@ -2,8 +2,11 @@ package com.example.linktech.counterButton
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
@@ -37,16 +40,20 @@ fun CounterUI(
     ) {
         Text("Counter : $counter")
 
-        Button(
-            onClick = onIncrease
-        ) {
-            Text("Increment")
-        }
+        Row {
+            Button(
+                onClick = onIncrease
+            ) {
+                Text("Increment")
+            }
 
-        Button(
-            onClick = onDecrease
-        ) {
-            Text("Decrement")
+            Spacer(modifier = Modifier.width(12.dp))
+
+            Button(
+                onClick = onDecrease
+            ) {
+                Text("Decrement")
+            }
         }
 
         IconButton(

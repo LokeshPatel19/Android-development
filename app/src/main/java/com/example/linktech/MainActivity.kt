@@ -24,6 +24,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.example.linktech.contactList.ContactActivity
 import com.example.linktech.counterButton.CounterActivity
+import com.example.linktech.loginPage.LoginActivity
 import com.example.linktech.profileCardScreen.ProfileActivity
 import com.example.linktech.ui.theme.LinktechTheme
 
@@ -111,6 +112,15 @@ fun DashboardScreen() {
             modifier = Modifier.fillMaxWidth()
         ) {
             Text("Count Button")
+        }
+
+        Spacer(modifier = Modifier.height(12.dp))
+
+        Button(
+            onClick = { launchProject(context, LoginActivity::class.java) },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text("Login Screen")
         }
 
         Spacer(modifier = Modifier.height(12.dp))
