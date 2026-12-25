@@ -43,6 +43,10 @@
             android:name=".tipCalculator.TipCalculatorActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".productNavigation.ProductNavigationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
